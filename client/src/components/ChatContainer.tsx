@@ -25,7 +25,7 @@ export default function ChatContainer() {
   const hasMessages = messages.length > 0
 
   return (
-    <div className="min-h-screen bg-blue-950 text-white flex flex-col">
+    <div className="min-h-screen bg-red-950 text-white flex flex-col">
       <div className={`px-6 py-4 flex items-center transition-all duration-300 ${hasMessages ? 'border-b border-white/10 justify-start' : 'justify-center'}`}>
         {hasMessages && (
           <div className="w-12 h-12 bg-blue-800 rounded-2xl flex items-center justify-center">
