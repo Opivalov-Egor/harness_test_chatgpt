@@ -25,7 +25,7 @@ export default function ChatContainer() {
   const hasMessages = messages.length > 0
 
   return (
-    <div className="min-h-screen bg-red-950 text-white flex flex-col">
+    <div className="min-h-screen bg-white text-gray-900 flex flex-col">
       <div className={`px-6 py-4 flex items-center transition-all duration-300 ${hasMessages ? 'border-b border-white/10 justify-start' : 'justify-center'}`}>
         {hasMessages && (
           <div className="w-12 h-12 bg-blue-800 rounded-2xl flex items-center justify-center">
@@ -51,8 +51,8 @@ export default function ChatContainer() {
                 <MessageSquare size={18} className="text-white fill-white" />
               </div>
             </div>
-            <h2 className="text-5xl font-semibold text-white">Hi there!</h2>
-            <h2 className="text-5xl font-semibold text-white mt-7">What would you like to know?</h2>
+            <h2 className="text-5xl font-semibold text-gray-900">Hi there!</h2>
+            <h2 className="text-5xl font-semibold text-gray-900 mt-7">What would you like to know?</h2>
             <p className="text-3xl text-gray-400 mt-7">Use one of the most common prompts below</p>
             <p className="text-3xl text-gray-400 mt-2">or ask your own question</p>
           </div>
