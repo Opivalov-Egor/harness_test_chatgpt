@@ -24,7 +24,7 @@ export default function InputArea({
   return (
     <div className={`p-6 transition-all duration-300 ${hasMessages ? 'fixed bottom-0 left-0 right-0 bg-red-950 flex justify-center' : ''}`}>
       <div className={`w-full ${hasMessages ? 'max-w-3xl' : ''}`}>
-        <div className="flex items-center gap-2 bg-blue-950 rounded-3xl pl-6 pr-0 py-0 border-2 border-blue-800">
+        <div className="flex items-center gap-2 bg-red-950 rounded-3xl pl-6 pr-0 py-0 border-2 border-red-800">
           
           <button
             onMouseDown={onVoiceStart}
@@ -34,7 +34,7 @@ export default function InputArea({
             className={`p-3 rounded-2xl transition-all ${
               isListening 
                 ? 'bg-gray-500 text-white' 
-                : 'bg-blue-950 text-gray-400'
+                : 'bg-red-950 text-gray-400'
             }`}
           >
             <Mic size={24} />
